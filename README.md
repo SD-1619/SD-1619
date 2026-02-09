@@ -14,8 +14,8 @@
   Hey there! I'm Sangram Dighe, an aspiring AI enthusiast currently in my final year of Bachelor's in AI and Data Science. Proficient in Python and Java, I delve into the realms of AI, ML, and DL. My journey includes web development experience and a solid grasp of algorithms. Skilled in tools like NumPy, Pandas, and TensorFlow, I'm passionate about AI's applications in NLP, computer vision, and neural networks.
 </p>
 - 🔭 I’m currently learning **Computer Vision, Data Science, Transfer learning**<br>
-- 📫 You can contact me <a href='https://sangram.aisaioit.in/#contact' target='_blank'>here</a><br>
-- 📄 Know about my experiences <a href='https://sangram.aisaioit.in/img/S%20D%20RESUME.pdf' target='_blank'>Resume Here</a><br>
+- 📫 You can contact me <a href='https://sangramd.vercel.app/#contact' target='_blank'>here</a><br>
+- 📄 Know about my experiences <a href='https://sangramd.vercel.app/SangramDResumeSYRv3.pdf' target='_blank'>Resume Here</a><br>
 
 
 
@@ -24,7 +24,7 @@
 <p align="left">
 <a href="https://linkedin.com/in/sd1619" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sd-1619" height="40" width="40" /></a>
   &nbsp;&nbsp;&nbsp;
-<a href="https://sangram.aisaioit.in" target="_blank"><img align="center" src="gif/website.svg" alt="sangram-website" height="40" width="40" /></a>
+<a href="https://sangramd.vercel.app" target="_blank"><img align="center" src="gif/website.svg" alt="sangram-website" height="40" width="40" /></a>
   &nbsp;&nbsp;&nbsp;
 <a href="https://www.hackerrank.com/sangramdighe1619" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sangram-hacker" height="40" width="40" /></a>
 </p>
