@@ -1,70 +1,54 @@
+<h1 align="center">Hi, I'm Sangram Dighe 👋</h1>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&duration=4500&pause=1000&color=00a8e8&center=true&vCenter=true&width=900&height=100&lines=Hello+Everyone+👋+Welcome+to+my+profile+!!;My+Name+is+Sangram+Dighe..;I+am+a+AI+and+Data+Enthusiast🤓..;I+!hate+coding🙂" alt="Typing SVG" /></a>
+<p align="center">
+  <a href="https://sangramd.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+Full-Stack+%2B+AI;Shipped+a+HIPAA-compliant+telehealth+app;Building+multi-agent+systems+with+LangGraph" alt="Typing intro" />
+  </a>
+</p>
 
-<h1 align="center">Hi 👋, I'm Sangram Dighe</h1>
+<p align="center">
+  <a href="https://sangramd.vercel.app">Portfolio</a> •
+  <a href="https://linkedin.com/in/sd1619">LinkedIn</a> •
+  <a href="mailto:sangramd1619@gmail.com">Email</a>
+</p>
 
-<img align='left' width='410' height='300' src="gif/neural.gif" width="900"/>
-&nbsp;&nbsp;
-<img align='right' width="410" height="300" alt='coding' src="https://media.tenor.com/uF7aJqxcM6QAAAAi/digital-skola-bertalenta-digital.gif">
+---
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-<hr>
-<h3 align="left">About me 👨‍💻:</h3>
+### About me
+
+I'm a Software Engineer in North Carolina and a Syracuse University MS Computer Science grad (2026). I build full-stack web and mobile apps and I like adding AI where it actually helps, not just where it sounds cool.
+
+- 🏥 Right now I build **RIAJ CLINIC**, a HIPAA-compliant telehealth app (Laravel + Flutter) for Restoration is a Journey, live on the App Store and Google Play.
+- ♿ Before that, I built an AWS + LLM pipeline that turns PDFs into WCAG 2.2 accessible documents with 97%+ tagging accuracy.
+- 🤖 On the side, I build multi-agent systems with LangGraph and CrewAI, and no-code AR/VR platforms.
+- 🌎 Open to Software Engineer, Full-Stack, and AI Engineer roles on the East Coast and Seattle.
+
+---
+
+### Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **EquityTraderX** | A 5-agent CrewAI crew writes a full trading app (53 files, 66 passing tests), then an 11-node LangGraph pipeline runs it with parallel analyst agents and hard risk rules. | Python, LangGraph, CrewAI, Streamlit |
+| **PDF Accessibility Pipeline** | 8-step pipeline that makes PDFs readable for screen reader users. Python handles structure, the LLM only writes alt text and summaries. | Python, AWS Lambda, Bedrock, pikepdf, Next.js |
+| **Multi-Style Text Rewriter** | One fine-tuned FLAN-T5 model rewrites text into 5 styles (Professional, Casual, Polite, Social, Emojify). | Python, HF Transformers, React, Flask |
+| **No-Code AR Platform** | Create and deploy image tracking, surface tracking, and 3D object tracking AR experiences without code. | React, 8th Wall, Three.js |
+| [**Cuse-RiskLens**](https://github.com/SD-1619/Cuse-Risklens) | Forecasts which Syracuse parcels are most at risk of code violations using crime and parking data. | Python |
+
+<!-- Add repo links to the table above as each project goes public. -->
+
+---
+
+### Tech I use
+
 <p align="left">
-  Hey there! I'm Sangram Dighe, an aspiring AI enthusiast currently in my final year of Bachelor's in AI and Data Science. Proficient in Python and Java, I delve into the realms of AI, ML, and DL. My journey includes web development experience and a solid grasp of algorithms. Skilled in tools like NumPy, Pandas, and TensorFlow, I'm passionate about AI's applications in NLP, computer vision, and neural networks.
+  <img src="https://skillicons.dev/icons?i=python,js,php,laravel,flutter,react,nextjs,postgres,mysql,supabase,aws,docker,git,linux,pytorch" alt="Tech stack" />
 </p>
-- 🔭 I’m currently learning **Computer Vision, Data Science, Transfer learning**<br>
-- 📫 You can contact me <a href='https://sangramd.vercel.app/#contact' target='_blank'>here</a><br>
-- 📄 Know about my experiences <a href='https://sangramd.vercel.app/SangramDResumeSYRv3.pdf' target='_blank'>Resume Here</a><br>
 
+**AI:** LangGraph · CrewAI · LangChain · OpenAI Agents SDK · MCP · Hugging Face Transformers
 
+---
 
-<hr>
-<h3 align="left">Connect with me 🔗:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sd1619" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sd-1619" height="40" width="40" /></a>
-  &nbsp;&nbsp;&nbsp;
-<a href="https://sangramd.vercel.app" target="_blank"><img align="center" src="gif/website.svg" alt="sangram-website" height="40" width="40" /></a>
-  &nbsp;&nbsp;&nbsp;
-<a href="https://www.hackerrank.com/sangramdighe1619" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sangram-hacker" height="40" width="40" /></a>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=SD-1619&layout=compact&theme=default&hide_border=true" alt="Top languages" height="150" />
 </p>
-<hr>
-<h3 align="left">Languages and Tools 🛠:</h3>
-<br>
-<p align="left">
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-</a>&nbsp;&nbsp;&nbsp;
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> 
-</a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> 
-</a>&nbsp;&nbsp;&nbsp;
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> 
-</a>&nbsp;&nbsp;&nbsp;
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> 
-</a> &nbsp;&nbsp;&nbsp;
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/java/java-original.svg" alt="pandas" width="40" height="40"/> 
-</a> &nbsp;&nbsp;&nbsp;
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-</a> &nbsp;&nbsp;&nbsp;
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-</a>&nbsp;&nbsp;&nbsp;
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-</a> &nbsp;&nbsp;&nbsp;
-</p>
-<hr>
-<p align="left"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=SD-1619&theme=nord" alt="sd-1619" /></a> 
-</p>
-<hr>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=SD-1619&show_icons=true&locale=en&theme=dark&private=true" alt="SD-1619" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=SD-1619&show_icons=true&locale=en&theme=dark"" alt="SD-1619" /></p>
-
