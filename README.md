@@ -29,7 +29,7 @@ I'm a Software Engineer in North Carolina and a Syracuse University MS Computer 
 
 | Project | What it does | Stack |
 |---|---|---|
-| **EquityTraderX** | A 5-agent CrewAI crew writes a full trading app (53 files, 66 passing tests), then an 11-node LangGraph pipeline runs it with parallel analyst agents and hard risk rules. | Python, LangGraph, CrewAI, Streamlit |
+| [**EquityTraderX**](https://github.com/SD-1619/EquityTraderX) · [Live demo](https://equitytraderx.streamlit.app/) | A 5-agent CrewAI crew wrote an 11-node LangGraph trading system, then I compared Claude, Grok and mixed models over 90 paper-trading cycles. Auditing the data in pandas, I found 4 bugs, including an accounting error that turned real losses into reported gains. | Python, LangGraph, CrewAI, Streamlit, pandas |
 | **PDF Accessibility Pipeline** | 8-step pipeline that makes PDFs readable for screen reader users. Python handles structure, the LLM only writes alt text and summaries. | Python, AWS Lambda, Bedrock, pikepdf, Next.js |
 | **Multi-Style Text Rewriter** | One fine-tuned FLAN-T5 model rewrites text into 5 styles (Professional, Casual, Polite, Social, Emojify). | Python, HF Transformers, React, Flask |
 | **No-Code AR Platform** | Create and deploy image tracking, surface tracking, and 3D object tracking AR experiences without code. | React, 8th Wall, Three.js |
